@@ -1,0 +1,193 @@
+.about fieldset {
+  width: 92vw;
+  border-radius: 16px;
+  background: rgba(147, 36, 165, 0.3);
+  border: 1px solid rgba(147, 36, 165, 0.1);
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+  margin: 3vw auto 5vw;
+  & legend {
+    border-radius: 16px;
+    padding: 2px 16px 0;
+    margin: 0 auto;
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+    background: rgba(147, 36, 165, 0.3);
+    border: 1px solid rgba(147, 36, 165, 0.1);
+    &:hover {
+      cursor: pointer;
+      transform: translate(2px, 2px);
+      box-shadow: inset 5px 5px 10px rgba(0, 0, 0, 0.17), 0 2px 15px rgba(0, 0, 0, 0.7);
+      transition: var(--transition);
+    }
+  }
+  &.shecodes legend {
+    & img {
+      width: 18vw;
+    }
+  }
+  &.freeCodeCamp legend {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    & img {
+      width: 5vw;
+      border-radius: 50%;
+      box-shadow: 0 5px 10px rgba(0, 0, 0, 0.5);
+      opacity: 0.7;
+    }
+    & a {
+      text-decoration: none;
+      font-size: 24px;
+      font-weight: 600;
+      color: #271e45;
+      text-shadow: var(--text-shadow);
+    }
+  }
+  & article {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: var(--gap-figure);
+    margin: 3vh auto;
+    text-align: center;
+    &.tool-logos {
+      --width-figure: clamp(25px, 6vw, 50px);
+      --gap-figure: 1vw;
+      padding-bottom: 3vh;
+    }
+  }
+}
+
+fieldset.shecodes figure:nth-child(1) {
+  --url_certificate: url("../icons/react.gif");
+}
+fieldset.shecodes figure:nth-child(2) {
+  --url_certificate: url("../icons/responsive.gif");
+}
+fieldset.shecodes figure:nth-child(3) {
+  --url_certificate: url("../icons/plus.gif");
+}
+fieldset.shecodes figure:nth-child(4) {
+  --url_certificate: url("../icons/basics.gif");
+}
+.freeCodeCamp {
+  --scale-figure: 1;
+  --padding-figure: 0px;
+  /* --opacity-figure: 1; */
+  & .certificate {
+    --width-figure: 27vw;
+    --gap-figure: 1.5vw;
+  }
+
+  & .certificate figure:hover img {
+    /* opacity: var(--opacity-figure); */
+    transform: translate(2px, 2px);
+    box-shadow: inset 5px 5px 10px rgba(0, 0, 0, 0.17), 0 2px 15px rgba(0, 0, 0, 0.7);
+    transition: var(--transition);
+  }
+}
+.shecodes {
+  /* --scale-figure: 1.8; */
+  --scale-figure: 1.1;
+  --padding-figure: 0px;
+  /* --padding-figure: 2vw; */
+  /* --opacity-figure: 0; */
+  & .certificate {
+    --width-figure: 18vw;
+    --gap-figure: 2.5vw;
+  }
+  & .certificate figure {
+    gap: 1vh;
+  }
+  & .certificate figure:hover img {
+    opacity: 0;
+  }
+  & .certificate figure a {
+    background: var(--url_certificate);
+    background-repeat: no-repeat;
+    background-position-y: -2.8vw;
+    background-size: cover;
+  }
+}
+figure {
+  width: var(--width-figure);
+  display: flex;
+  flex-flow: column;
+  justify-content: space-between;
+  gap: 0.2vh;
+  & a {
+    text-decoration: none;
+  }
+  & figcaption {
+    width: 100%;
+    --max_line_ellipsis: 1;
+    margin: 0 auto;
+    color: var(--scheme-clr-btn);
+    font-style: italic;
+    text-shadow: var(--text-shadow);
+    pointer-events: none;
+    text-align: center;
+  }
+}
+.certificate figure {
+  transition: opacity var(--transition), scale var(--transition);
+
+  &:hover img {
+    cursor: pointer;
+  }
+  & img {
+    border-radius: 6px;
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+    padding: 2px;
+    width: 100%;
+    height: 100%;
+    height: auto;
+    object-fit: contain;
+    opacity: 1;
+    transition: opacity var(--transition), scale var(--transition);
+    scale: var(--scale-figure);
+  }
+  & figcaption {
+    font-size: clamp(0px, 0.7em, 16px);
+    /* margin: 0 auto;
+    color: var(--scheme-clr-btn);
+    font: italic smaller sans-serif;
+    text-shadow: var(--text-shadow);
+    pointer-events: none;
+    text-align: center; */
+  }
+}
+.tool-logos {
+  & img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  & figcaption {
+    /* color: var(--scheme-clr-btn); */
+    /* text-shadow: var(--text-shadow); */
+    font-size: clamp(0px, 0.5em, 10px);
+    /* pointer-events: none; */
+  }
+}
+.rotating {
+  animation: rotating 10s linear infinite;
+}
+@keyframes rotating {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+@media (max-width: 500px) {
+  .about fieldset article {
+    &.tool-logos {
+      padding-bottom: 0;
+    }
+    & figcaption {
+      display: none;
+    }
+  }
+}

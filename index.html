@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="./img/final_palette.ico" type="image/x-icon" />
+    <link rel="shortcut icon" href="./img/final_palette.ico" type="image/x-icon" />
+    <title>FrontEnd Photoshop portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Pacifico&family=Pattaya&display=swap"
+      rel="stylesheet"
+    />
+    <!-- <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=close,more"
+    /> -->
+    <link rel="stylesheet" href="./css/iframe-box.css" />
+    <link rel="stylesheet" href="./css/main-2_1.css" />
+    <link rel="stylesheet" href="./css/about.css" />
+
+    <script src="https://kit.fontawesome.com/d7f76280ff.js" crossorigin="anonymous" defer></script>
+
+    <script type="text/javascript" src="./js/main-prtfolio.js" defer></script>
+    <script type="text/javascript" src="./js/about.js" defer></script>
+
+    <link rel="icon" href="/favicon-32x32.png?v=6cba562cbd10e31af925a976f3db73f7" type="image/png" />
+  </head>
+  <body>
+    <!--! ========================== "iframe-box" Box с видеo, карта ========================== -->
+    <div class="popup-viideo">
+      <button type="button" class="close-btn">&times;</button>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d325520.5187255532!2d30.20304715541216!3d50.40143246141613!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4cf4ee15a4505%3A0x764931d2170146fe!2z0JrQuNC10LIsINCj0LrRgNCw0LjQvdCwLCAwMjAwMA!5e0!3m2!1sru!2ses!4v1764409643275!5m2!1sru!2ses"
+        width="600"
+        height="450"
+        style="border: 0"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      ></iframe>
+      <!-- <iframe
+        class="iframe-box"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d325516.56937701366!2d30.203044201422376!3d50.40200749619638!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4cf4ee15a4505%3A0x5f251d1397901804!2z0LPQvtGA0L7QtCDQmtC40LXQsiwg0JrQuNC10LIsINCj0LrRgNCw0LjQvdCwLCAwMjAwMA!5e0!3m2!1sru!2ses!4v1764236566934!5m2!1sru!2ses"
+        width="600"
+        height="450"
+        style="border: 0"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      ></iframe> -->
+    </div>
+    <!-- !========= scroll__content scrolling --- overflow-y: auto;========================== -->
+    <!-- <div class="progressbar" id="progressbar" style="display: none"></div>
+    <div class="scroll-path" style="display: none"></div> -->
+    <!--!================== Кастомный курсор ================================================= -->
+    <div id="cursor"></div>
+    <!--  !===============Перемещение текста всплывающей подсказки ===========================  -->
+    <div class="tooltip glass"></div>
+    <!--? Сменить тему -->
+    <!-- !==========   "header" ================================================================-->
+    <header class="header">
+      <div class="navbar-brand logo-tbut tooltip-active" style="--tooltip-content: Профіль SheCodes">
+        <a href="https://www.shecodes.io/graduates/93245-tetiana-butok" target="_blank">Tetiana Butok</a>
+      </div>
+      <!-- <div class="water-btn moon-sun" style="--clr-btn: #ff7e5f"></div> -->
+      <!-- <div class="water-btn moon-sun"></div> -->
+      <!-- ?==================================== navigation ===================================  -->
+      <nav class="navigation">
+        <div class="toggle-btn water-btn tooltip-active" style="--tooltip-content: Розгорнути меню"><span></span></div>
+        <ul>
+          <li><a href="#">&#160;</a></li>
+          <!--* &#160; &nbsp; -->
+
+          <li><a href="./my_about.html">Про мене</a></li>
+          <li><a href="#" style="pointer-events: none">FrontEnd</a></li>
+          <li><a href="./my_photoshop.html">PhotoShop</a></li>
+          <li><a href="#contacts">Контакти</a></li>
+          <div id="marker" style="left: 0; top: 0; width: 100px"></div>
+        </ul>
+        <!-- !====== light dark  Когда пользователь вручную переключает тему ========= -->
+        <div class="theme-toggle water-btn tooltip-active"><span></span></div>
+      </nav>
+    </header>
+    <div class="container">
+      <main class="hero">
+        <!-- !=============== "hero" section =====================================================-->
+        <section class="about" id="about">
+          <div class="box-elipse">
+            <div class="elipse elipse-left hero-video">
+              <video autoplay muted loop>
+                <source type="video/mp4" src="./img/laptop.mp4" />
+              </video>
+            </div>
+            <!-- <div class="elipse elipse-left"><img src="./img/113720(1).jpg" /></div> -->
+            <hgroup>
+              <h1>
+                Привіт! <br />
+                <strong>Мене звати Тетяна,</strong>
+              </h1>
+              <h2>Frontend розробник з України.</h2>
+              <br />
+              <h2>
+                <strong>Моя мета</strong> — поєднувати чистий код і привабливий дизайн, щоб робити веб-продукт зручним
+                та візуально стильним.
+              </h2>
+            </hgroup>
+          </div>
+        </section>
+      </main>
+      <footer id="contacts">
+        <div class="water-btn tooltip-active" style="--tooltip-content: м.Київ Україна; --clr-btn: #f00">
+          <a href="#"><i class="fa fa-map-marker" aria-hidden="true"></i></a>
+        </div>
+        <div class="water-btn tooltip-active" style="--tooltip-content: Профіль GitHub; --clr-btn: #00060f">
+          <a href="https://github.com/TetianaBut" target="_blank">
+            <i class="fa-brands fa-github"></i>
+            <!-- <i class="fa-brands fa-github fa-beat-fade"></i> -->
+          </a>
+        </div>
+        <div class="water-btn tooltip-active" style="--tooltip-content: Профіль Instagram; --clr-btn: #c32aa3">
+          <a href="https://www.instagram.com/tbutok54/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+        <div class="water-btn tooltip-active" style="--tooltip-content: Профіль facebook; --clr-btn: #1877f2">
+          <a href="https://www.facebook.com/tatyana.butok" target="_blank"
+            ><i class="fa fa-facebook fa-sm" aria-hidden="true"></i
+          ></a>
+        </div>
+        <div class="water-btn tooltip-active" style="--tooltip-content: Facebook-Messenger; --clr-btn: #0084ff">
+          <a href="https://www.facebook.com/tatyana.butok" target="_blank"
+            ><i class="fa-brands fa-facebook-messenger"></i
+          ></a>
+        </div>
+        <div class="water-btn tooltip-active" style="--tooltip-content: Профіль telegram; --clr-btn: #761d76">
+          <a href="https://web.telegram.org/k" target="_blank"><i class="fa-brands fa-telegram"></i></a>
+        </div>
+        <div class="water-btn tooltip-active" style="--tooltip-content: Відправте по email; --clr-btn: #01dbc2">
+          <!-- <a href="mailto:tbutok54@gmail.com"><i class="fa-solid fa-envelope"></i></a> -->
+          <a href="mailto:nbutok54@gmail.com" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-custom-class=""
+            ><i class="fa-solid fa-envelope"></i
+          ></a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
