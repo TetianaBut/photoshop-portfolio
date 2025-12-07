@@ -678,10 +678,10 @@ hgroup {
     /* margin-top: 148px; */
     /* transform: translateY(-66px); */
     &:has(video) {
-      border-radius: 40% 36px 50%;
+      border-radius: 10% 36px 50%;
     }
     & video {
-      border-radius: 40% 36px 50%;
+      border-radius: 10% 36px 50%;
     }
     &.elipse-left {
       float: left;
